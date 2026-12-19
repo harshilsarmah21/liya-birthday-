@@ -112,3 +112,8 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
+function startBirthdayMusic() {
+    const music = document.getElementById("birthdayMusic");
+    music.volume = 0.5;
+    music.play();
+}
